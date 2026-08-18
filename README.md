@@ -1,3 +1,5 @@
+
+
 # 🧠 LLM Reflection Lab
 
 An interactive research tool for exploring recursive reasoning in Large Language Models through iterative self-reflection. Watch as LLMs refine their thinking across multiple iterations without external feedback.
@@ -14,7 +16,7 @@ This project implements a **thinking loop** system where LLMs iteratively improv
 - 🎯 **Identify** gaps and assumptions  
 - 📈 **Refine** their answers progressively
 - 🧩 **Explore** different reasoning paths
-<img width="1652" height="843" alt="Screenshot 2025-08-15 at 10 49 42 AM" src="https://github.com/user-attachments/assets/2f62a3a7-845c-482b-84c8-89c49a041d25" />
+<img width="1652" height="843" alt="Screenshot 2025-08-15 at 10 49 42 AM" src="https://github.com/user-attachments/assets/2f62a3a7-845c-482b-84c8-89c49a041d25" />
 ## ✨ Features
 
 ### Core Functionality
@@ -40,7 +42,7 @@ This project implements a **thinking loop** system where LLMs iteratively improv
 - **📊 Complexity Metrics**: Vocabulary diversity and logical connector usage
 - **🌊 Topic Flow Sankey**: How topics persist or change between iterations
 - **↔️ Convergence Timeline**: Tracks exploration vs exploitation phases
-<img width="740" height="742" alt="Screenshot 2025-08-15 at 10 51 21 AM" src="https://github.com/user-attachments/assets/0239ef23-83aa-430c-afe6-fcfb93e75124" />
+<img width="740" height="742" alt="Screenshot 2025-08-15 at 10 51 21 AM" src="https://github.com/user-attachments/assets/0239ef23-83aa-430c-afe6-fcfb93e75124" />
 
 ## 🚀 Quick Start
 
@@ -187,7 +189,8 @@ llm-reflection-lab/
 
 The system extracts reasoning through:
 - Native `reasoning` fields (e.g., OpenAI o1 models)
-- `<think>...</think>` tags in responses
+- `<think>...
+` tags in responses
 - Configurable extraction patterns
 
 ### Convergence Patterns
@@ -237,7 +240,7 @@ Contributions are welcome! Please feel free to submit a Pull Request.
 ```bash
 # Clone your fork
 git clone https://github.com/YOUR_USERNAME/llm-reflection-lab.git
-cd thinking-loop-experiment
+cd llm-reflection-lab
 
 # Install in development mode
 uv sync --dev
